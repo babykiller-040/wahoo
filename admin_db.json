@@ -1,0 +1,65 @@
+{
+    "videos": [],
+    "news": [],
+    "settings": {
+        "auth": {
+            "passwordHash": "8a30e9ff1b0c2bec47325294bb3c0627aaa7ca192e4a8e6c10b398fa2135dfe0",
+            "sessionTimeoutMinutes": 30,
+            "loginAttemptLimit": 5,
+            "enableLockScreen": true,
+            "loginAttempts": 0,
+            "lockedUntil": 0
+        },
+        "profile": {
+            "name": "Admin",
+            "email": "admin@csdream.com",
+            "pictureUrl": ""
+        },
+        "site": {
+            "websiteName": "CS DREAM",
+            "logoUrl": "images\/cs dream.png",
+            "footerText": "Empowering Tech Innovators Worldwide",
+            "contactEmail": "support@csdream.com"
+        },
+        "contact": {
+            "email": "support@csdream.com",
+            "phone": "+250 795647344",
+            "address": "Gicumbi District, Rwanda"
+        },
+        "upload": {
+            "maxVideoMB": 50,
+            "allowedFormats": [
+                "mp4",
+                "webm"
+            ],
+            "autoThumbnail": true
+        },
+        "notifications": {
+            "enabled": true,
+            "sound": true,
+            "email": false,
+            "popupDuration": 4
+        },
+        "appearance": {
+            "theme": "dark",
+            "primaryColor": "#000000",
+            "fontSize": "16px"
+        },
+        "analytics": {
+            "trackingEnabled": true,
+            "autoClearOldDataDays": 90
+        },
+        "system": {
+            "autoRefreshInterval": 20
+        }
+    },
+    "coding": {
+        "heroImage": "server:\/\/uploads\/images\/1777731482-pngtree-a-white-silhouette-of-software-developer-wearing-headphones-coding-on-computer-image_18721636.webp",
+        "courses": {
+            "html-css": "server:\/\/uploads\/images\/1777731482-html5_and_css3.webp",
+            "python": "server:\/\/uploads\/images\/1777731482-hd-python-logo-symbol-transparent-png-735811696257415dbkifcuokn.png",
+            "java": "server:\/\/uploads\/images\/1777731482-javascript-logo-html-clip-art-png-favpng-agprxbqgjqyphtbvj0qcxg4k5.jpg",
+            "cpp": "server:\/\/uploads\/images\/1777731482-png-clipart-the-c-programming-language-programmer-computer-programming-programming-blue-logo.png"
+        }
+    }
+}
